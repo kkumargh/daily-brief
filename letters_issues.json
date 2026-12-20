@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-20",
+  "count": 39,
+  "href": "letters/2026-12-20.html",
+  "label": "Dec 20, 2026"
+ },
+ {
   "date": "2026-12-13",
   "count": 35,
   "href": "letters/2026-12-13.html",
@@ -43,7 +49,7 @@
  },
  {
   "date": "earlier",
-  "count": 282,
+  "count": 317,
   "href": "letters/earlier.html",
   "label": "Earlier letters (archive)"
  }
